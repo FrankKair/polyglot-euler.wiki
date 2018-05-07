@@ -5,6 +5,6 @@ Welcome to the **polyglot-euler** wiki!
 
 Currently we have C++, Crystal, Elixir, Erlang, Go, JavaScript, Python, ReasonML, Ruby, Rust and Swift.
 
-We're looking forward for contributions in C, Obj-C, D, C#, Java, Kotlin, Scala, Clojure, Common Lisp, Scheme, Racket, Haskell, OCaml, F#, Hy, Julia, Lua, Nim...
+We're looking forward for contributions in C, Obj-C, D, C#, Java, Kotlin, Scala, Clojure, Common Lisp, Scheme, Racket, Haskell, OCaml, F#, Elm, Hy, Julia, Lua, Nim...
 
 Have fun! 🤓💻
